@@ -8,6 +8,14 @@
 
 /* Begin PBXBuildFile section */
 		49433CA62A142C8300473E6F /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 49433CA52A142C8300473E6F /* main.cpp */; };
+		49433CAE2A142D5B00473E6F /* OpenGL.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 49433CAD2A142D5B00473E6F /* OpenGL.framework */; };
+		49433CB02A142D7900473E6F /* libglfw.3.3.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 49433CAF2A142D7900473E6F /* libglfw.3.3.dylib */; };
+		49433CB32A142DBD00473E6F /* Canvas.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 49433CB12A142DBD00473E6F /* Canvas.cpp */; };
+		49433CC92A14308800473E6F /* Transform3D.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 49433CC12A14308800473E6F /* Transform3D.cpp */; };
+		49433CCB2A14308800473E6F /* Matrix3f.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 49433CC32A14308800473E6F /* Matrix3f.cpp */; };
+		49433CCC2A14308800473E6F /* Matrix4f.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 49433CC42A14308800473E6F /* Matrix4f.cpp */; };
+		49933DAD2A58B775004C7BDD /* Rasterizer.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 49933DAB2A58B775004C7BDD /* Rasterizer.cpp */; };
+		49AF256A2A5F600C00C32B1F /* Clipper.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 49AF25682A5F600C00C32B1F /* Clipper.cpp */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -25,6 +33,28 @@
 /* Begin PBXFileReference section */
 		49433CA22A142C8300473E6F /* SoftwareRenderer_v2 */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = SoftwareRenderer_v2; sourceTree = BUILT_PRODUCTS_DIR; };
 		49433CA52A142C8300473E6F /* main.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = main.cpp; sourceTree = "<group>"; };
+		49433CAD2A142D5B00473E6F /* OpenGL.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenGL.framework; path = System/Library/Frameworks/OpenGL.framework; sourceTree = SDKROOT; };
+		49433CAF2A142D7900473E6F /* libglfw.3.3.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libglfw.3.3.dylib; path = ../../../usr/local/Cellar/glfw/3.3.2/lib/libglfw.3.3.dylib; sourceTree = "<group>"; };
+		49433CB12A142DBD00473E6F /* Canvas.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Canvas.cpp; sourceTree = "<group>"; };
+		49433CB22A142DBD00473E6F /* Canvas.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Canvas.hpp; sourceTree = "<group>"; };
+		49433CBC2A14308800473E6F /* Matrix4f.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = Matrix4f.hpp; sourceTree = "<group>"; };
+		49433CBD2A14308800473E6F /* Transform3D.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = Transform3D.hpp; sourceTree = "<group>"; };
+		49433CBF2A14308800473E6F /* Matrix3f.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = Matrix3f.hpp; sourceTree = "<group>"; };
+		49433CC02A14308800473E6F /* Quaternion.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = Quaternion.hpp; sourceTree = "<group>"; };
+		49433CC12A14308800473E6F /* Transform3D.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = Transform3D.cpp; sourceTree = "<group>"; };
+		49433CC32A14308800473E6F /* Matrix3f.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = Matrix3f.cpp; sourceTree = "<group>"; };
+		49433CC42A14308800473E6F /* Matrix4f.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = Matrix4f.cpp; sourceTree = "<group>"; };
+		49433CC52A14308800473E6F /* types.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = types.hpp; sourceTree = "<group>"; };
+		49433CC62A14308800473E6F /* Vector4.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = Vector4.hpp; sourceTree = "<group>"; };
+		49433CC72A14308800473E6F /* Vector3.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = Vector3.hpp; sourceTree = "<group>"; };
+		49433CC82A14308800473E6F /* Vector2.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = Vector2.hpp; sourceTree = "<group>"; };
+		49433CCD2A1430AD00473E6F /* math.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; path = math.hpp; sourceTree = "<group>"; };
+		49433CCE2A14398600473E6F /* stb_image.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = stb_image.h; sourceTree = "<group>"; };
+		49933DAB2A58B775004C7BDD /* Rasterizer.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Rasterizer.cpp; sourceTree = "<group>"; };
+		49933DAC2A58B775004C7BDD /* Rasterizer.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Rasterizer.hpp; sourceTree = "<group>"; };
+		49AF25682A5F600C00C32B1F /* Clipper.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = Clipper.cpp; sourceTree = "<group>"; };
+		49AF25692A5F600C00C32B1F /* Clipper.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = Clipper.hpp; sourceTree = "<group>"; };
+		49AF256B2A675DE500C32B1F /* tiny_obj_loader.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = tiny_obj_loader.h; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -32,6 +62,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				49433CAE2A142D5B00473E6F /* OpenGL.framework in Frameworks */,
+				49433CB02A142D7900473E6F /* libglfw.3.3.dylib in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -43,6 +75,7 @@
 			children = (
 				49433CA42A142C8300473E6F /* SoftwareRenderer_v2 */,
 				49433CA32A142C8300473E6F /* Products */,
+				49433CAC2A142D5B00473E6F /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -57,9 +90,46 @@
 		49433CA42A142C8300473E6F /* SoftwareRenderer_v2 */ = {
 			isa = PBXGroup;
 			children = (
+				49AF256B2A675DE500C32B1F /* tiny_obj_loader.h */,
+				49433CCE2A14398600473E6F /* stb_image.h */,
+				49433CCD2A1430AD00473E6F /* math.hpp */,
+				49433CBB2A14308800473E6F /* math */,
 				49433CA52A142C8300473E6F /* main.cpp */,
+				49433CB12A142DBD00473E6F /* Canvas.cpp */,
+				49433CB22A142DBD00473E6F /* Canvas.hpp */,
+				49933DAB2A58B775004C7BDD /* Rasterizer.cpp */,
+				49933DAC2A58B775004C7BDD /* Rasterizer.hpp */,
+				49AF25682A5F600C00C32B1F /* Clipper.cpp */,
+				49AF25692A5F600C00C32B1F /* Clipper.hpp */,
 			);
 			path = SoftwareRenderer_v2;
+			sourceTree = "<group>";
+		};
+		49433CAC2A142D5B00473E6F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				49433CAF2A142D7900473E6F /* libglfw.3.3.dylib */,
+				49433CAD2A142D5B00473E6F /* OpenGL.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		49433CBB2A14308800473E6F /* math */ = {
+			isa = PBXGroup;
+			children = (
+				49433CBC2A14308800473E6F /* Matrix4f.hpp */,
+				49433CBD2A14308800473E6F /* Transform3D.hpp */,
+				49433CBF2A14308800473E6F /* Matrix3f.hpp */,
+				49433CC02A14308800473E6F /* Quaternion.hpp */,
+				49433CC12A14308800473E6F /* Transform3D.cpp */,
+				49433CC32A14308800473E6F /* Matrix3f.cpp */,
+				49433CC42A14308800473E6F /* Matrix4f.cpp */,
+				49433CC52A14308800473E6F /* types.hpp */,
+				49433CC62A14308800473E6F /* Vector4.hpp */,
+				49433CC72A14308800473E6F /* Vector3.hpp */,
+				49433CC82A14308800473E6F /* Vector2.hpp */,
+			);
+			path = math;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -119,7 +189,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				49933DAD2A58B775004C7BDD /* Rasterizer.cpp in Sources */,
+				49433CCC2A14308800473E6F /* Matrix4f.cpp in Sources */,
 				49433CA62A142C8300473E6F /* main.cpp in Sources */,
+				49433CC92A14308800473E6F /* Transform3D.cpp in Sources */,
+				49433CCB2A14308800473E6F /* Matrix3f.cpp in Sources */,
+				49AF256A2A5F600C00C32B1F /* Clipper.cpp in Sources */,
+				49433CB32A142DBD00473E6F /* Canvas.cpp in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -238,7 +314,13 @@
 		49433CAA2A142C8300473E6F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
 				CODE_SIGN_STYLE = Automatic;
+				HEADER_SEARCH_PATHS = /usr/local/Cellar/glfw/3.3.2/include;
+				LIBRARY_SEARCH_PATHS = (
+					/usr/local/Cellar/glfw/3.3.2/lib/,
+					/usr/local/Cellar/glfw/3.3.2/lib,
+				);
 				PRODUCT_NAME = "$(TARGET_NAME)";
 			};
 			name = Debug;
@@ -246,7 +328,13 @@
 		49433CAB2A142C8300473E6F /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
 				CODE_SIGN_STYLE = Automatic;
+				HEADER_SEARCH_PATHS = /usr/local/Cellar/glfw/3.3.2/include;
+				LIBRARY_SEARCH_PATHS = (
+					/usr/local/Cellar/glfw/3.3.2/lib/,
+					/usr/local/Cellar/glfw/3.3.2/lib,
+				);
 				PRODUCT_NAME = "$(TARGET_NAME)";
 			};
 			name = Release;
